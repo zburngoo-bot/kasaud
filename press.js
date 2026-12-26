@@ -4,7 +4,7 @@
 (function () {
   'use strict';
   var D = document;
-  var TUJUAN = 'https://bukukasaud.vercel.app/';
+  var TUJUAN = 'https://zburngoo-bot.github.io/bukukasaud/';
   var MS = 3000;
   var t = null, btn = null, fired = false, sx = 0, sy = 0;
 
