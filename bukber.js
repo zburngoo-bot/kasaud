@@ -5,7 +5,7 @@
   var D = document, W = window;
   var ID = '127NjS8TorTDxr-GzDZo1M33x_ay4yBy1C0SEre5bDNQ';
   var SHEET = 'Daftar Belanja';
-  var LINK = 'https://docs.google.com/spreadsheets/d/' + ID + '/edit?usp=drivesdk';
+  var LINK = 'https://docs.google.com/spreadsheets/d/' + ID + '/preview';
   var POLL = 20000;
   var PARSED = null, SIG = '', n = 0, loading = false, lastErr = false, lastTime = 0, obsT = 0;
 
