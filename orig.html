@@ -1,0 +1,158 @@
+<!doctype html>
+<html lang="id"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#fafafa" media="(prefers-color-scheme: light)"><meta name="theme-color" content="#141415" media="(prefers-color-scheme: dark)"><meta name="robots" content="noindex"><title>Kas SI AUD - Anggota</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{--bg:#fafafa;--card:#fff;--raised:#f4f4f5;--ink:#171717;--t2:#525252;--t3:#6b6b6b;--line:rgba(23,23,23,.1);--line2:rgba(23,23,23,.18);--acc:#2b4a8b;--onacc:#fff;--pos:#16a34a;--neg:#dc2626;--warn:#b45309;--ease:cubic-bezier(.22,1,.36,1);color-scheme:light}
+@media(prefers-color-scheme:dark){:root{--bg:#141415;--card:#19191b;--raised:#232325;--ink:#ededed;--t2:#a1a1a6;--t3:#8e8e94;--line:rgba(237,237,237,.09);--line2:rgba(237,237,237,.16);--acc:#9db4ea;--onacc:#0f1730;--pos:#4cc38a;--neg:#e5484d;--warn:#e0a458;color-scheme:dark}}
+html{-webkit-text-size-adjust:100%;max-width:100%;overflow-x:hidden}*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;background:var(--bg);color:var(--ink);font:400 15px/22px "IBM Plex Sans",system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;font-variant-numeric:tabular-nums;padding:env(safe-area-inset-top,0px) env(safe-area-inset-right,0px) env(safe-area-inset-bottom,0px) env(safe-area-inset-left,0px)}
+.wrap{max-width:760px;margin:0 auto;padding:16px 16px 48px;display:grid;gap:16px}
+header{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.brand{display:flex;gap:12px;align-items:center;min-width:0}.brand>div:last-child{min-width:0}
+.logo{flex:none;width:32px;height:32px;display:grid;place-items:center;color:var(--ink)}.logo svg{width:28px;height:28px}
+h1{margin:0;font-size:18px;line-height:24px;font-weight:600}
+h2{margin:0 0 12px;font-size:16px;line-height:24px;font-weight:500}
+.mute{color:var(--t3);margin:0;font-size:13px;line-height:20px}
+.st{display:flex;gap:8px;align-items:flex-start;font-size:13px;line-height:20px;margin:0;padding:8px 12px;border-radius:8px;background:var(--card);border:1px solid var(--line);color:var(--t2);overflow-wrap:anywhere}
+.st::before{content:"";flex:none;width:8px;height:8px;margin-top:6px;border-radius:50%;background:var(--pos)}.st.bad::before{background:var(--neg)}.st.bad{border-color:color-mix(in srgb,var(--neg) 45%,var(--line))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px}
+button,select,textarea{font:inherit;font-size:16px;color:var(--ink)}
+button{font-size:14px;font-weight:500;line-height:20px;cursor:pointer;border:1px solid var(--line2);background:var(--card);border-radius:8px;padding:8px 16px;min-height:40px;-webkit-tap-highlight-color:transparent;transition:background-color .15s var(--ease),border-color .15s var(--ease),color .15s var(--ease),opacity .15s var(--ease),transform .15s var(--ease)}
+button:hover:not(:disabled){background:var(--raised)}button:active:not(:disabled){transform:scale(.98)}
+button:focus-visible,select:focus-visible,textarea:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
+header button{min-height:36px;padding:4px 12px;font-size:13px}
+button.pri{width:100%;min-height:48px;border:1px solid transparent;border-radius:10px;font-size:15px;background:var(--acc);color:var(--onacc)}
+button.pri:hover:not(:disabled){background:color-mix(in srgb,var(--acc) 88%,var(--ink))}
+.hero{display:flex;gap:20px;align-items:center;flex-wrap:wrap}
+.hero>div:nth-child(2){flex:1 1 200px;min-width:0}
+.ringbox{position:relative;width:96px;height:96px;flex:none}.ringbox svg{width:100%;height:100%;transform:rotate(-90deg)}
+.ringbox circle{stroke-width:10px}.ringbox circle:first-child{stroke:var(--line2)}#ring{stroke:var(--acc);transition:stroke-dashoffset .4s var(--ease)}
+.ringbox b{position:absolute;inset:0;display:grid;place-items:center;font:500 18px/1 "IBM Plex Mono",ui-monospace,monospace}
+.big{font:500 clamp(24px,7.6vw,32px)/1.15 "IBM Plex Mono",ui-monospace,SFMono-Regular,monospace;letter-spacing:0;overflow-wrap:anywhere}
+.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;width:100%}
+.grid div{background:var(--raised);border-radius:8px;padding:12px;min-width:0}
+.grid small{display:block;font-size:12px;line-height:16px;color:var(--t3)}
+.grid b{display:block;margin-top:4px;font:500 15px/20px "IBM Plex Mono",ui-monospace,monospace;overflow-wrap:anywhere}
+ul{list-style:none;margin:0;padding:0}li{padding:12px 0;border-bottom:1px solid var(--line)}li:first-child{padding-top:0}li:last-child{border:0;padding-bottom:0}
+li b{font-weight:500}
+.mt{display:flex;align-items:center;gap:12px}.mt b{font-size:15px;font-weight:500}.amtn{margin-left:auto;font:500 14px/20px "IBM Plex Mono",ui-monospace,monospace}
+.av{flex:none;width:32px;height:32px;border-radius:8px;display:grid;place-items:center;font-weight:500;font-size:13px;background:var(--raised);color:var(--t2)}
+.bar{height:4px;border-radius:2px;background:var(--raised);margin:8px 0 12px;overflow:hidden}.bar i{display:block;height:100%;border-radius:2px;background:var(--ink)}
+.stamp{display:inline-flex;align-items:center;gap:8px;font-size:13px;line-height:20px;color:var(--t2)}
+.stamp::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--t3)}
+.stamp.red::before{background:var(--neg)}.stamp.grn::before{background:var(--pos)}.stamp.mus::before{background:var(--warn)}
+.red{color:var(--neg)}.grn{color:var(--pos)}.mus{color:var(--warn)}
+.stamp.red,.stamp.grn,.stamp.mus{color:var(--t2)}
+.hist{overflow-x:clip;margin:0 -4px}.hist table{border-collapse:collapse;width:100%;font-size:13px}
+.hist th{position:sticky;top:0;z-index:2;background:var(--card);box-shadow:0 1px 0 var(--line2);color:var(--t3);font-weight:500;padding:8px 0;text-align:center;font-size:12px;line-height:16px}
+.hist td{padding:2px;text-align:center;border-top:1px solid var(--line)}.hist td:first-child{text-align:left;white-space:nowrap;font-weight:500;padding:8px 8px 8px 4px}
+.hist tr.now td:first-child{color:var(--acc)}
+.hist button.c{position:relative;width:100%;min-width:32px;min-height:40px;padding:0;border:0;border-radius:8px;background:transparent;font-size:0;color:transparent}
+.hist button.c::before{content:"";position:absolute;left:50%;top:50%;width:12px;height:12px;margin:-6px 0 0 -6px;border-radius:50%}
+.hist button.c:hover:not(:disabled){background:var(--raised)}
+.hist button.ok::before{background:var(--ink)}
+.hist button.no{background:color-mix(in srgb,var(--neg) 8%,transparent)}.hist button.no::before{border:1.5px solid var(--neg)}
+.hist button.half::before{border:1.5px solid var(--warn);background:linear-gradient(90deg,var(--warn) 50%,transparent 50%)}
+.hist button.fu::before{width:4px;height:4px;margin:-2px 0 0 -2px;background:var(--line2)}
+.hist button.fu.adv::before{width:8px;height:8px;margin:-4px 0 0 -4px;background:var(--t3)}
+.hist button.kam::before{width:10px;height:2px;margin:-1px 0 0 -5px;border-radius:1px;background:var(--line2)}
+.lg{display:inline-block;width:10px;height:10px;border-radius:50%;margin:0 4px 0 0;vertical-align:-1px;box-sizing:border-box}
+.lg-ok{background:var(--ink)}.lg-no{border:1.5px solid var(--neg)}.lg-half{border:1.5px solid var(--warn);background:linear-gradient(90deg,var(--warn) 50%,transparent 50%)}.lg-kam{width:10px;height:2px;border-radius:1px;background:var(--line2);vertical-align:3px}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:0 0 12px}.row button{flex:1 1 auto;font-size:13px;min-height:36px}
+label{font-weight:500;font-size:13px;line-height:20px;color:var(--t2)}
+select,textarea{width:100%;margin:4px 0 16px;padding:10px 12px;border:1px solid var(--line2);border-radius:8px;background:var(--card);line-height:22px;transition:border-color .15s var(--ease)}textarea{min-height:96px;resize:vertical}
+.leg{font-size:13px;line-height:20px;color:var(--t3);margin:12px 0 0}
+@media(max-width:440px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.grid div:nth-child(3){grid-column:1/-1}.card{padding:16px}}
+@media(min-width:900px){.wrap{max-width:1120px;padding:32px 32px 64px;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start}header,.st,.hero,#kk,.dcard,#rp{grid-column:1/-1}#rp>*{max-width:520px}.card{padding:24px}}
+@media(prefers-reduced-motion:reduce){*{transition-duration:.01ms!important}}
+</style></head><body><main class="wrap">
+<header><div class="brand"><div class="logo" aria-hidden="true"><svg viewBox="0 0 28 28" fill="none"><circle cx="14" cy="14" r="11" stroke="currentColor" stroke-width="2"/><circle cx="14" cy="14" r="5.5" fill="currentColor"/></svg></div><div><h1>Kas SI AUD</h1><p class="mute" id="per">Tampilan anggota · hanya lihat</p></div></div><button id="lp" type="button">Lapor</button></header>
+<p class="st" id="st" role="status">Menyambung…</p>
+<div id="app" hidden style="display:contents">
+<section class="card hero" aria-label="Ringkasan kas">
+<div class="ringbox"><svg width="136" height="136" viewBox="0 0 136 136"><circle cx="68" cy="68" r="54" fill="none" stroke-width="13"/><circle id="ring" cx="68" cy="68" r="54" fill="none" stroke-width="13" stroke-linecap="round" stroke-dasharray="339.3" stroke-dashoffset="339.3"/></svg><b id="pc">0%</b></div>
+<div><p class="mute" style="margin:0">Kas terkumpul</p><div class="big" id="tot">Rp0</div><p class="mute" id="tar">dari target Rp0</p></div>
+<div class="grid"><div><small>Kas keluar</small><b id="kl">Rp0</b></div><div><small>Sisa kas</small><b id="sisa">Rp0</b></div><div><small>Tunggakan</small><b id="owe" class="red">Rp0</b></div></div>
+</section>
+<section class="card" id="kk" hidden><h2>Kas keluar</h2><p class="mute" id="kt" style="margin:0"></p></section>
+<section class="card mcard" aria-label="Status anggota"><h2>Setoran per anggota</h2><ul id="mem"></ul></section>
+<section class="card acard" aria-label="Riwayat input admin"><h2>Riwayat input admin</h2><ul id="hl"><li class="mute">Memuat…</li></ul></section>
+<section class="card dcard" aria-label="Riwayat harian"><h2>Riwayat harian</h2>
+<div class="row"><button id="fa" type="button" aria-pressed="false">Tampilkan tanggal mendatang</button></div>
+<div class="hist" id="hs"></div>
+<p class="leg"><span class="lg lg-ok"></span>lunas · <span class="lg lg-no"></span>belum bayar · <span class="lg lg-half"></span>kurang (Jumat Rp2.000) · <span class="lg lg-kam"></span>Kamis libur. Ketuk sel yang salah untuk melapor.</p></section>
+<section class="card" id="rp" aria-label="Lapor kesalahan"><h2>Lapor kesalahan</h2>
+<p class="mute" style="margin:0 0 12px">Data tidak sesuai? Laporan dikirim lewat WhatsApp ke admin (0857-4954-6610).</p>
+<label for="rn">Nama</label><select id="rn"></select>
+<label for="rd">Tanggal (opsional)</label><select id="rd"></select>
+<label for="rt">Apa yang salah?</label><textarea id="rt" placeholder="Contoh: saya sudah bayar Rp2.000 tapi tercatat belum"></textarea>
+<button class="pri" id="wa" type="button">Kirim lewat WhatsApp</button></section>
+</div></main>
+<script>
+const SID="1L723Gi-EKi2ekO2oilwr2T57AAZpyLeptnHfrnrVYJc",GID="2059761791",WA="6285749546610",HIST="https://bukukasaud.vercel.app/api/log";
+const $=i=>document.getElementById(i),h=(t,c,x)=>{const e=document.createElement(t);if(c)e.className=c;if(x!=null)e.textContent=x;return e};
+const R=n=>"Rp"+Math.round(n).toString().replace(/\B(?=(\d{3})+(?!\d))/g,".");
+const fd=d=>new Date(d+"T00:00:00").toLocaleDateString("id-ID",{weekday:"short",day:"numeric",month:"short"});
+const fy=d=>new Date(d+"T00:00:00").toLocaleDateString("id-ID",{day:"numeric",month:"short",year:"numeric"});
+const today=()=>{const t=new Date();return t.getFullYear()+"-"+String(t.getMonth()+1).padStart(2,"0")+"-"+String(t.getDate()).padStart(2,"0")};
+const sum=(a,k)=>a.reduce((s,o)=>s+o[k],0);
+let S={names:[],rows:[],keluar:0,ket:""},all=false,ok=false,sig="";
+
+function load(){return new Promise((res,rej)=>{const cb="kasCb"+Date.now(),s=document.createElement("script");
+ const cl=()=>{clearTimeout(to);delete window[cb];s.remove()},to=setTimeout(()=>{cl();rej({code:"timeout"})},15000);
+ window[cb]=d=>{cl();d&&d.status==="ok"&&d.table?res(d.table):rej({code:"gviz",msg:d&&d.errors&&d.errors[0]&&d.errors[0].detailed_message})};
+ s.onerror=()=>{cl();rej({code:"net"})};
+ s.src="https://docs.google.com/spreadsheets/d/"+SID+"/gviz/tq?gid="+GID+"&headers=1&tqx=responseHandler:"+cb+"&_="+Date.now();document.head.append(s)})}
+function parse(t){const lab=t.cols.map(c=>(c.label||"").trim()),rows=t.rows.map(r=>r.c||[]);
+ const ti=lab.findIndex(x=>/total kas/i.test(x)),n=ti>3?ti-3:6,names=lab.slice(3,3+n);
+ const str=c=>c?(c.f!=null?String(c.f):c.v!=null?String(c.v):""):"";
+ const num=c=>{if(!c||c.v==null)return 0;const x=parseFloat(String(c.v).replace(",","."));return isNaN(x)?0:x};
+ const iso=c=>{let s=str(c);const m=/Date\((\d+),(\d+),(\d+)/.exec(String(c&&c.v));if(!/^\d{4}-\d{2}-\d{2}$/.test(s)&&m)s=m[1]+"-"+String(+m[2]+1).padStart(2,"0")+"-"+String(+m[3]).padStart(2,"0");return /^\d{4}-\d{2}-\d{2}$/.test(s)?s:""};
+ const out=[];rows.forEach(r=>{const d=iso(r[1]);if(!d)return;const kam=str(r[2])==="Kamis"||/libur/i.test(str(r[10])),dw=new Date(d+"T00:00:00").getDay();
+  out.push({d,kam,due:kam?0:(dw===5&&d>="2026-09-25"?2:1),p:names.map((_,m)=>kam?0:num(r[3+m]))})});
+ let keluar=0,ket="";const a=rows.findIndex(r=>/^anggota$/i.test(str(r[12])));if(a>=0&&rows[a+1]){keluar=num(rows[a+1][15]);ket=str(rows[a+1][17]).trim()}
+ return{names,rows:out,keluar,ket}}
+function stats(rows,n,td){return Array.from({length:n},(_,m)=>{let tot=0,tar=0,owe=0,adv=0;
+ rows.forEach(r=>{const p=r.p[m];tot+=p;tar+=r.due;if(r.d<=td)owe+=Math.max(0,r.due-p);else adv+=p});
+ return{tot:tot*1e3,tar:tar*1e3,owe:owe*1e3,adv:adv*1e3}})}
+function histR(a){const L=$("hl");L.replaceChildren();if(!a.length){L.append(h("li","mute","Belum ada riwayat."));return}
+ a.slice(0,30).forEach(o=>{const li=h("li"),t=new Date(o.t);li.append(h("b","",o.by),h("span","mute"," · "+t.toLocaleString("id-ID",{day:"numeric",month:"short",hour:"2-digit",minute:"2-digit"}).replace(/\./g,":")),
+  h("div",o.via==="koreksi"?(o.to<o.fr?"red":"grn"):"",o.via==="koreksi"?"Koreksi "+o.m+" · "+fd(o.d1)+": "+R(o.fr*1e3)+" → "+R(o.to*1e3)+(o.note?" · "+o.note:""):o.m+" "+R(o.amt)+(o.n?" ("+o.n+" hari"+(o.d1?", "+fd(o.d1)+(o.d2&&o.d2!==o.d1?" – "+fd(o.d2):""):"")+")":"")+(o.via==="foto"?" · lewat foto":"")));L.append(li)})}
+async function hist(){try{const r=await fetch(HIST,{cache:"no-store"}),d=await r.json();if(d&&d.ok)histR(d.items||[])}catch(e){}}
+function say(t,bad){const e=$("st");e.textContent=t;e.className="st"+(bad?" bad":"")}
+function render(){const{names,rows,keluar,ket}=S,td=today(),st=stats(rows,names.length,td),tot=sum(st,"tot"),tar=sum(st,"tar"),owe=sum(st,"owe"),pct=tar?tot/tar:0;
+ $("tot").textContent=R(tot);$("tar").textContent="dari target "+R(tar);$("pc").textContent=Math.round(pct*100)+"%";
+ $("ring").style.strokeDashoffset=339.3*(1-Math.min(1,pct));$("kl").textContent=R(keluar);$("sisa").textContent=R(tot-keluar);$("owe").textContent=R(owe);
+ if(rows.length)$("per").textContent="Periode "+fy(rows[0].d)+" – "+fy(rows[rows.length-1].d)+" · hanya lihat";
+ $("kk").hidden=!(keluar||ket);$("kt").textContent=R(keluar)+(ket?" · "+ket:"");
+ const L=$("mem");L.replaceChildren();
+ names.map((n,i)=>({n,...st[i]})).sort((a,b)=>b.tot-a.tot).forEach(o=>{const li=h("li"),t=h("div","mt"),bar=h("div","bar"),f=h("i"),
+  g=o.owe>0?["Nunggak "+R(o.owe),"red"]:o.adv>0?["Lunas · "+R(o.adv)+" di muka","mus"]:["Lunas","grn"];
+  t.append(h("span","av",(o.n[0]||"?").toUpperCase()),h("b","",o.n),h("span","amtn",R(o.tot)));f.style.width=Math.min(100,o.tar?o.tot/o.tar*100:0)+"%";bar.append(f);li.append(t,bar,h("span","stamp "+g[1],g[0]));L.append(li)});
+ const T=h("table"),hd=h("tr");hd.append(h("th","","Tanggal"));names.forEach(n=>hd.append(h("th","",n)));T.append(hd);
+ rows.filter(r=>all||r.d<=td).sort((a,b)=>a.d<b.d?1:-1).forEach(r=>{const tr=h("tr",r.d===td?"now":""),past=r.d<=td;tr.append(h("td","",fd(r.d)+(r.d===td?" •":"")));
+  r.p.forEach((p,m)=>{const td2=h("td"),b=h("button","c");b.type="button";let tx;
+   if(r.kam){b.className+=" kam";b.textContent="–";tx="libur"}
+   else if(!past){b.className+=(p>=r.due?" fu adv":" fu");b.textContent=p>=r.due?"✓":"·";tx=p?"lunas di muka":"belum jatuh tempo"}
+   else if(p>=r.due){b.className+=" ok";b.textContent="✓";tx="lunas"}
+   else if(p>0){b.className+=" half";b.textContent="½";tx="kurang (Rp"+p*1e3+" dari Rp"+r.due*1e3+")"}
+   else{b.className+=" no";b.textContent="✗";tx="belum bayar"}
+   b.onclick=()=>{$("rn").value=String(m);$("rd").value=r.d;$("rt").value="Di dashboard tertulis: "+tx+". ";$("rp").scrollIntoView({behavior:"smooth"});$("rt").focus({preventScroll:true})};
+   td2.append(b);tr.append(td2)});T.append(tr)});
+ $("hs").replaceChildren(T);
+ const key=names.join("|")+"|"+rows.length;if(key!==sig){sig=key;const rn=$("rn"),rd=$("rd");rn.replaceChildren();names.forEach((n,i)=>{const o=h("option","",n);o.value=i;rn.append(o)});
+  rd.replaceChildren();const o0=h("option","","Tidak tertentu");o0.value="";rd.append(o0);rows.filter(r=>!r.kam&&r.d<=td).sort((a,b)=>a.d<b.d?1:-1).forEach(r=>{const o=h("option","",fy(r.d));o.value=r.d;rd.append(o)})}}
+function stamp(){say("Langsung dari Google Sheets · diperbarui "+new Date().toLocaleTimeString("id-ID",{hour:"2-digit",minute:"2-digit",second:"2-digit"}).replace(/\./g,":")+" · otomatis tiap 15 detik")}
+async function tick(){try{const S2=parse(await load());if(!S2.names.length||!S2.rows.length)throw{code:"fmt"};S=S2;render();ok=true;$("app").hidden=false;stamp();hist()}
+ catch(e){const c=e&&e.code;if(ok){say("Gagal memperbarui, menampilkan data terakhir. Mencoba lagi…",true);return}
+  say(c==="fmt"?"Format sheet tidak dikenali. Hubungi admin.":"Data belum bisa dimuat. Periksa internet, atau minta admin memastikan Google Sheets bisa dilihat oleh siapa saja yang punya link."+(e&&e.msg?" ("+e.msg+")":""),true)}}
+$("fa").onclick=()=>{all=!all;$("fa").setAttribute("aria-pressed",String(all));$("fa").textContent=all?"Sembunyikan tanggal mendatang":"Tampilkan tanggal mendatang";render()};
+$("lp").onclick=()=>{const e=$("rp");if(!$("app").hidden)e.scrollIntoView({behavior:"smooth"});else location.href="https://wa.me/"+WA};
+$("wa").onclick=()=>{const n=S.names[+$("rn").value]||"-",d=$("rd").value,t=$("rt").value.trim();
+ const msg="Lapor kesalahan Buku Kas SI AUD\nNama: "+n+"\nTanggal: "+(d?fy(d):"-")+"\nPesan: "+(t||"-");
+ window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(msg),"_blank","noopener")};
+document.addEventListener("visibilitychange",()=>{if(!document.hidden)tick()});
+tick();setInterval(()=>{if(!document.hidden)tick()},15000);
+</script></body></html>
