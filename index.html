@@ -14,7 +14,9 @@ fetch('orig.html',{cache:'no-store'}).then(r=>r.text()).then(t=>{const P=[
 [`const out=[];rows.forEach(r=>{const d=iso(r[1]);if(!d)return;const kam=str(r[2])==="Kamis"||/libur/i.test(str(r[10])),dw=new Date(d+"T00:00:00").getDay();`,`const out=[];rows.forEach(r=>{const d=iso(r[1]);if(!d)return;const bl=BKL.includes(d),kam=str(r[2])==="Kamis"||/libur/i.test(str(r[9]))||bl,dw=new Date(d+"T00:00:00").getDay();`],
 [`out.push({d,kam,due:kam?0:(dw===5&&d>="2026-09-25"?2:1),p:names.map((_,m)=>kam?0:num(r[3+m]))})});`,`out.push({d,kam,bl,due:kam?0:(dw===5&&d>="2026-09-25"?2:1),p:names.map((_,m)=>(kam&&!bl)?0:num(r[3+m]))})});reAlok(out);`],
 [`<span class="lg lg-kam"></span>Kamis libur. Ketuk sel yang salah untuk melapor.`,`<span class="lg lg-kam"></span>Kamis dan 21–26 Des libur. Ketuk sel yang salah untuk melapor.`],
-[`<script src='hp.js?v=10'><\/script>`,`<script src='hp.js?v=13'><\/script>`],
-[`<script src='race.js?v=6'><\/script>`,`<script src='race.js?v=6'><\/script><script src='bukber.js?v=3'><\/script>`]];
+[`<script src='hp.js?v=10'><\/script>`,`<script src='hp.js?v=14'><\/script>`],
+[`<script src='race.js?v=6'><\/script>`,`<script src='race.js?v=6'><\/script><script src='bukber.js?v=3'><\/script>`],
+[`rows.filter(r=>!r.kam&&r.d<=td)`,`rows.filter(r=>!r.kam&&(all||Math.abs(Math.round((new Date(r.d+"T00:00:00")-new Date(td+"T00:00:00"))/864e5))<=10))`],
+[`const key=names.join("|")+"|"+rows.length;if(key!==sig)`,`const key=names.join("|")+"|"+rows.length+"|"+(all?1:0);if(key!==sig)`]];
 for(const[a,b]of P)t=t.split(a).join(b);document.open();document.write(t);document.close()}).catch(()=>{location.replace('orig.html')});
 </script></body></html>
