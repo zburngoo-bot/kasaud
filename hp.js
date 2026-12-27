@@ -392,14 +392,14 @@
       if (typeof S === 'undefined' || !S || !S.rows) return null;
       var td = today();
       var showAll = (typeof all !== 'undefined') && all;
-      /* anggota: tabel riwayat default menampilkan ±10 hari, jadi pilihan tanggal ikut ±10 hari */
-      if (showAll) return S.rows.slice();
-      return S.rows.filter(function (r) {
-        var df = Math.round((new Date(r.d + 'T00:00:00') - new Date(td + 'T00:00:00')) / 864e5);
-        return Math.abs(df) <= 10;
-      });
-        .sort(function (a, b) { return a.d < b.d ? 1 : -1; })
-        .map(function (r) { return r.d; });
+      var list = S.rows.slice();
+      if (!showAll) {
+        list = list.filter(function (r) {
+          var df = Math.round((new Date(r.d + 'T00:00:00') - new Date(td + 'T00:00:00')) / 864e5);
+          return Math.abs(df) <= 10;
+        });
+      }
+      return list.sort(function (a, b) { return a.d < b.d ? 1 : -1; }).map(function (r) { return r.d; });
     } catch (e) { return null; }
   }
   function pickDate(d) {
