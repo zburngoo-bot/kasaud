@@ -414,7 +414,8 @@
     }
     rd.value = d;
   }
-  if (D.getElementById('hs')) {
+  if (D.getElementById('hs') && D.getElementById('rd')) {
+    /* hanya web anggota: di admin ketukan sel membuka koreksi kas */
     D.getElementById('hs').addEventListener('click', function (e) {
       var b = e.target && e.target.closest ? e.target.closest('button') : null;
       if (!b) return;
